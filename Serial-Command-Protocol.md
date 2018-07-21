@@ -14,3 +14,6 @@ Commands are parsed when the newline/carriage return character is encountered.
 * For command which don't require returns, i.e a reset command, the board should respond with a generic ASCII ACK (0x06)
 * For commands which return information, the board should finish transmission with the ASCII EOT character (0x04)
 * For unrecognised commands, the board should respond with the ASCII NAK character (0x15)
+
+### Device identification
+We should try be as true to existing standards as possible. When port-scanning for the board, or any other board, it should respond to the ASCII Enquiry character (ENQ, 0x05) with identifying information, i.e "windy_m1"
